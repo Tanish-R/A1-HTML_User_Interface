@@ -14,16 +14,23 @@ export default function AccountNavigation() {
     <div id="wd-account-navigation">
       {links.map((link) => (
         <span key={link}>
-          <Link href={`/account/${link}`}>
-            {link === "signin"
-              ? "Signin"
-              : link === "signup"
-                ? "Signup"
-                : "Profile"}
+          <Link
+            href={`/account/${link}`}
+            className={pathname.endsWith(link) ? "font-semibold text-black" : "text-red-600"}
+          >
+            {link === "signin" ? "Signin" : link === "signup" ? "Signup" : "Profile"}
           </Link>
           <br />
         </span>
       ))}
+      {currentUser?.role === "ADMIN" && (
+        <Link
+          href="/account/users"
+          className={pathname.endsWith("users") ? "font-semibold text-black" : "text-red-600"}
+        >
+          Users
+        </Link>
+      )}
     </div>
   );
 }
