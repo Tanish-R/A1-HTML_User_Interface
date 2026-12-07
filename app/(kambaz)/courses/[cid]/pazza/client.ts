@@ -72,7 +72,7 @@ export type Stats = {
 
 // roster + folders
 export const getRoster = async (cid: string): Promise<RosterUser[]> =>
-  (await http.get(`${COURSES_API}/${cid}/users`)).data;
+  (await http.get(`${COURSES_API}/${cid}/pazza/roster`)).data;
 export const listFolders = async (cid: string): Promise<Folder[]> =>
   (await http.get(`${COURSES_API}/${cid}/pazza/folders`)).data;
 export const createFolder = async (cid: string, name: string): Promise<Folder> =>
