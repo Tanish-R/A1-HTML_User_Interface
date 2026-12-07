@@ -11,8 +11,8 @@ export default function Labs() {
       <a id="wd-server-github" className="block" href="https://github.com/Tanish-R/webdev-server" target="_blank" rel="noopener noreferrer">
         https://github.com/Tanish-R/webdev-server
       </a>
-      <a id="wd-server-render" className="block" href="https://webdev-server-bbry.onrender.com/" target="_blank" rel="noopener noreferrer">
-        Render URL: https://webdev-server-bbry.onrender.com/
+      <a id="wd-server-render" className="block" href="https://ch6-46qc.onrender.com" target="_blank" rel="noopener noreferrer">
+        Render URL: https://ch6-46qc.onrender.com
       </a>
       <ul>
         <li>
