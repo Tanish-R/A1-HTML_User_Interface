@@ -96,14 +96,14 @@ export default function AnswersSection({ postId, user, answers, onChanged }: {
 }) {
   const myRole = isInstructor(user) ? "instructor" : "student";
   const sections = [
-    { role: "student" as const, title: "Student's Answers", hint: "students collectively construct a single answer" },
-    { role: "instructor" as const, title: "Instructor's Answers", hint: "where instructors collectively construct a single answer" },
+    { role: "student" as const, title: "Student's Answers", hint: "students can post any number of answers" },
+    { role: "instructor" as const, title: "Instructor's Answers", hint: "instructors can post any number of answers" },
   ];
   return (
     <div id="wd-pazza-answers">
       {sections.map(({ role, title, hint }) => {
         const list = answers.filter((a) => a.authorRole === role);
-        const canAnswer = myRole === role && list.length === 0;
+        const canAnswer = myRole === role;
         return (
           <section key={role} id={`wd-pazza-${role}-answers`} className="border-t-4 border-neutral-300 bg-neutral-50 px-4 py-3">
             <h4 className="font-bold">
